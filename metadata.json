@@ -1,5 +1,6 @@
 {
-  "name": "Varun Mayya Tribute",
+  "name": "Varun Mayya",
   "description": "A creative tribute website to Varun Mayya, the Architect of Synthetic Media.",
+  "logo": "/favicon.ico",
   "requestFramePermissions": []
 }
